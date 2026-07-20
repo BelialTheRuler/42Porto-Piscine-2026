@@ -1,0 +1,6 @@
+ssh-keygen = para criar a ssh key
+colei no infra
+cat ~/.ssh/id_rsa.pub = para ver a key
+touch id_rsa_pub = criar o ficheiro
+nano id_rsa_pub = para colar a chave
+

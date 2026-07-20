@@ -1,0 +1,5 @@
+touch testShell00 = para criar o file
+truncate 40 testShell00 = para dar o size de 40
+chmod 755 testShell00 = mudar premissao para rwxr-xr-x , dono pode ler/escrever/executar permisssoes
+	grupo pode ler/executar
+	outros pode ler/executar
