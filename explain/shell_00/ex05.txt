@@ -1,0 +1,6 @@
+git log --format='%H' -n5 = mostra o log dos ultimo 5 commits.
+	git log = mostra os logs de commits.
+	--format='%H' = deixa so as hashes.
+	-n5 = mostra os ultimos 5
+
+corre com bash + nome do .sh

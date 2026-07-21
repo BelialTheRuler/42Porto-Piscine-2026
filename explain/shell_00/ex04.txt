@@ -1,0 +1,5 @@
+touch midLS
+ls -ptm
+	p = adiciona o / nos files
+	t = orderna por mais recente
+	m = separa por virgula

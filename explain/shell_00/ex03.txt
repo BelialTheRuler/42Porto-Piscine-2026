@@ -1,6 +1,6 @@
-ssh-keygen = para criar a ssh key
+ssh-keygen -t ed25519 = para criar a ssh key com o algoritmo ed25519
 colei no infra
-cat ~/.ssh/id_rsa.pub = para ver a key
-touch id_rsa_pub = criar o ficheiro
-nano id_rsa_pub = para colar a chave
+cat /home/gasilva/.ssh/id_ed25519.pub = para ver a key
+touch id_ed25519.pub = criar o ficheiro
+nano id_ed25519.pub = para colar a chave
 
