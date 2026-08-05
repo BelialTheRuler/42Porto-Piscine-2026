@@ -1,0 +1,13 @@
+
+void    ft_ultimate_div_mod(int *a, int *b) {
+	// create the int div and mod
+        int     div;
+        int     mod;
+	// give the dive the the divede of a and b || give the mod the difference of a and b
+        div = (*a / *b);
+        mod = (*a % *b);
+	// give a the value of the div || give b the value of the mod
+        *a = div;
+        *b = mod;
+}
+

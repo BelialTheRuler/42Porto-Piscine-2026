@@ -1,0 +1,6 @@
+#!/bin/sh = para correr o sh
+
+id -nG $FT_USER = id para identificar os users
+		-nG = n imprime nome na vez de numero / G imprime todos os grupos
+
+$FT_USER = usar o username de quem usa

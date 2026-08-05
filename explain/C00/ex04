@@ -1,0 +1,27 @@
+#include <unistd.h>
+
+//print the letter according to the output
+void	ft_is_negative(int a)
+
+{
+// if a is higher or equal to 0 gives P since is positive
+	if (a >= 0)
+	{
+		write(1, "P", 1);
+	}
+// other wise gives N since its negative.
+	else
+	{
+		write(1, "N", 1);
+	}
+}
+/* 
+int	main(void)
+{
+	ft_is_negative(42);
+	printf("\n");
+	ft_is_negative(0);
+	printf("\n");
+	ft_is_negative(-42);
+	printf("\n");
+} */

@@ -1,0 +1,3 @@
+echo "Z" - dá print do texto dentro ""
+> z - cria um file com o nome z
+Ao usar cat le o conteudo do file name z que é Z

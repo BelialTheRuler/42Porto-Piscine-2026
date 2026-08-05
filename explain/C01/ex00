@@ -1,0 +1,10 @@
+include <unistd.h>
+
+//pointer to *nbr
+void	ft_ft(int *nbr)
+
+{
+	// This instruction tells the nbr pointer that the address must receive the value 42
+	// This means that the variable n called on Main will now have the value 42
+	*nbr = 42;
+}

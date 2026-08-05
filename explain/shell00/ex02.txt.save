@@ -1,0 +1,23 @@
+mkdir test0 e test2 = criar diretorios
+touch test1 test3 test4 test5 = criar os files
+truncate -s 4 test1 = tamanho do file a 4 bytes
+truncate -s 1 test3 = tamanho do file a 1 bytes  
+truncate -s 2 test4 = tamanho do file a 2 bytes
+truncate -s 1 test5 = tamanho do file a 1 bytes
+truncate -s 5 test6 = tamanho do file a 5 bytes
+chmod 731 test0 = Dono pode ler/escrever/executar
+		grupo pode executar
+		publico pode ler/executar
+chmod 714 test1 = Dono pode ler/escrever/executar
+		grupo pode executar
+		publico pode ler
+chmod 504 test2 = Dono pode executar
+		Publico pode ler
+chmod 404 test3 test5 = Dono pode ler
+			Publico pode ler
+chmod 641 test4 = Dono pode ler/escrever
+		grupo pode ler
+		publico pode executar
+chmod 777 test6 = todos podem ler/escrever/executar
+ln -s test0 test6 = cria link para test0 (pasta)
+ tar -cf exo2.tar * = compila tudo num so ficheiro com a extensao .tar

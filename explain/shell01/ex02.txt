@@ -1,0 +1,13 @@
+find . -type f -name '*.sh' -exec basename {} .sh \;
+
+find =  comando de procura
+. = pasta atual
+-type f = define que procura por um file
+-name '*.sh' expecifica que quer procurar por aquela extensao em especifico
+-exec = pede ao find para executar
+basename = remove o caminho do diretorio ao exec ficando so xxx.sh
+{} = find substitui o que encontra pelas chaves
+.sh = (parâmetro do basename):passa uma extensão ao comando basename,remove esse sufixo do final
+\ = indica a find onde termina o -exec , a barra é necessaria para o ; nao ser interpretado pela shell
+
+

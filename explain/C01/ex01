@@ -1,0 +1,16 @@
+// This instruction tells the nbr pointer that the address must receive the value 42
+// This means that the variable n called on Main will now have the value 42
+	
+	
+#include <unistd.h>
+
+void    ft_ultimate_ft(int *********nbr)
+
+{
+	// With this instruction all the pointers who are pointing to 
+	// the same address will now point to the value 42
+        *********nbr = 42;
+}
+~                                                                                                       
+~                                                                                                       
+~                      

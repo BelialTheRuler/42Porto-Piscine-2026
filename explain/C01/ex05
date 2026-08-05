@@ -1,0 +1,25 @@
+#include <unistd.h>
+
+void    ft_putstr(char *str)
+{
+        int     i;
+
+        i = 0;
+	// While the string doesn't reach the null
+        while (str[i] != '\0')
+        {
+        	// Each Char passed by the index "i" will be printed
+                write(1 ,&str[i], 1);
+                i++;
+        }
+}
+/*
+int     main(void)
+{
+        char    *string;
+
+        string = "42 Porto!";
+        ft_putstr(string);
+        return 0;
+}*/
+

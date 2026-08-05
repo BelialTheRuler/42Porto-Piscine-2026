@@ -1,0 +1,10 @@
+#include <unistd.h>
+
+void    ft_div_mod(int a, int b, int *div, int *mod)
+{	
+	// Divide a with b
+        *div = a / b;
+        // give the rest of the division
+        *mod = a % b;
+}
+
