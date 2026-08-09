@@ -1,0 +1,42 @@
+
+ex00 - ft_strlen
+------------------
+- Conta quantos caracteres tem a string ate ao '\0'.
+- i comeca em 0, avanca enquanto str[i] nao for '\0', devolve i.
+- Base para outras funcoes que precisam de saber o tamanho da string.
+
+ex01 - ft_putstr
+------------------
+- Escreve a string no ecra, um caracter de cada vez, com write(1, &str[i], 1).
+- Para quando encontra o '\0'.
+- Nao devolve nada (void), so imprime.
+
+ex02 - ft_putnbr
+------------------
+- Objetivo: Receber um 'int' e imprimi-lo caracter a caracter na tela.
+- Recursividade (nb / 10): O operador '% 10' obtem o ultimo digito (da
+  direita). A funcao chama-se a si propria com 'nb / 10' primeiro para
+  garantir que os digitos sao impressos da esquerda para a direita.
+- Sinal Negativo (-): A condicao '(nb < 0 && nb / 10 == 0)' garante que
+  o sinal '-' e impresso apenas uma vez, no digito mais a esquerda.
+- Conversao ASCII (+ '0'): Soma '0' (48 em ASCII) ao resto do numero
+  ('(nb % 10)') para converter o valor numerico num caracter imprimivel.
+- Seguranca INT_MIN: Multiplica o resto por -1 '((nb % 10) * -1)' em vez
+  de inverter o numero inteiro ('nb = -nb'), evitando overflow do valor
+  minimo (-2147483648).
+  
+ex03 - ft_atoi
+-----------------
+- Objetivo: Converter uma string de texto ('char *') num valor numerico
+  inteiro ('int').
+- Limpeza de Espacos: Avanca o indice 'i' enquanto encontrar espacos
+  (ASCII 32) ou caracteres invisiveis (ASCII 9 a 13: \t, \n, \v, \f, \r).
+- Validacao do Sinal (if): Aceita APENAS UM sinal ('+' ou '-'). Se for '-',
+  define o multiplicador para -1. Se houver sinais duplos (ex: "--42"),
+  a leitura falha e devolve 0.
+- Matematica do Acumulador: Para converter e juntar os digitos, faz:
+  conversao = (conversao * 10) + (str[i] - '0')
+  (multiplicar por 10 avanca uma casa decimal; subtrair '0' converte o
+  caracter ASCII no seu valor numerico).
+- Interrupcao de Leitura: Para a conversao imediatamente no primeiro
+  caracter que nao seja um digito numerico (ex: "42abc" devolve 42).

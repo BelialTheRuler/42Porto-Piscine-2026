@@ -1,0 +1,27 @@
+EX00: ft_print_program_name.c
+- Objetivo: Imprimir apenas o nome do programa executável seguido de uma nova linha.
+- Explicação do Código:
+  1. O programa recebe argc e argv no main.
+  2. A condição 'argc > 0' confirma que existe pelo menos um argumento.
+  3. O nome do programa está guardado no primeiro elemento do vetor: argv[0].
+  4. Um loop percorre a string argv[0] carácter a carácter até encontrar o '\0' de fim de string, imprimindo cada letra com o write().
+  5. Imprime o carácter '\n' no final.
+
+
+EX01: ft_print_params.c
+- Objetivo: Imprimir todos os argumentos passados ao programa na ordem normal (um por linha).
+- Explicação do Código:
+  1. O índice exterior é inicializado em i = 1 para ignorar o argv[0] (nome do programa).
+  2. A condição 'argc > 1' garante que foram passados argumentos adicionais. Se não houver argumentos, o programa não imprime nada.
+  3. O loop exterior (i) percorre todos os argumentos do índice 1 até ao índice (argc - 1).
+  4. O loop interior (j) percorre os caracteres da string atual 'argv[i]' e imprime-os um a um.
+  5. Após imprimir cada palavra, envia uma nova linha '\n' e avança para o argumento seguinte (i++).
+
+
+EX02: ft_rev_params.c
+- Objetivo: Imprimir todos os argumentos passados ao programa por ordem inversa (do último para o primeiro).
+- Explicação do Código:
+  1. O índice exterior é inicializado diretamente no último argumento válido: i = argc - 1.
+  2. A condição 'argc > 1' valida a existência de argumentos.
+  3. O loop exterior é executado de forma decremental (i--) enquanto i > 0.
+  4. Parar no i > 0 garante que a contagem termina no primeiro parâmetro do utilizador (argv[1]) e não imprime o argv[0].

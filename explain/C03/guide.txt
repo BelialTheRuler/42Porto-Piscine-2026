@@ -1,0 +1,47 @@
+GUIA RAPIDO - C03 (funcoes de strings)
+=======================================
+
+Padrao geral do modulo
+-----------------------
+Todos os exercicios reimplementam funcoes da string.h, mas com prototipos
+ligeiramente diferentes (sem const, n como unsigned int, etc). A logica e
+sempre: percorrer a string com um indice manual, sem usar as funcoes da libc.
+
+ex00 - ft_strcmp
+-----------------
+- Compara s1 e s2 char a char.
+- Enquanto s1[i] OU s2[i] nao forem '\0' (o || e importante - se fosse &&,
+  pararia cedo demais quando uma string termina antes da outra).
+- Retorna a diferenca entre os chars na primeira posicao diferente
+  (positivo, negativo ou 0).
+
+ex01 - ft_strncmp
+------------------
+- Igual ao strcmp, mas limitado a n caracteres.
+- Ponto de atencao: se n == 0, deve retornar 0 sem comparar nada - o while
+  ja trata isso bem.
+
+ex02 - ft_strcat
+-----------------
+- Concatena src ao fim de dest.
+- Padrao classico: primeiro while so avanca i ate ao '\0' de dest (encontra
+  onde colar), segundo while copia src a partir dai.
+- Nao esquecer o '\0' final.
+
+ex03 - ft_strncat
+------------------
+- Como o strcat, mas so copia ate nb chars de src.
+- Mesma estrutura de dois while, so muda a condicao do segundo (j < nb).
+
+ex04 - ft_strstr
+-----------------
+- Procura a primeira ocorrencia de to_find dentro de str.
+- Caso especial importante: se to_find for string vazia, retorna str logo.
+- ft_strstr(str, to_find) procura a primeira ocorrência de to_find dentro de str.
+
+i percorre str, testando cada posição como possível início do match.
+c compara str[i+c] com to_find[c] enquanto forem iguais.
+Se chegar ao fim de to_find (to_find[c+1] == '\0') com tudo igual, encontrou → devolve &str[i].
+Se to_find[0] == '\0', devolve str logo (caso especial, igual à strstr real).
+Se percorrer tudo sem match, devolve 0.
+
